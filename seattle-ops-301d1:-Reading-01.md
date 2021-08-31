@@ -1,3 +1,7 @@
+Vincent Bailey
+
+8/30/2021
+
 # What's the Difference between Windows and Windows Server?
 
 The desktop version of Windows Server looks very similar to the GUI of Windows 10. But everything changes once you get under the hood. Windows Server is meant to deal with services that multiple people can access across a network, so the software installed with Windows Server out of the box are very different than the software that comes with Windows 10 out of the box.
